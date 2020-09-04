@@ -1,0 +1,2 @@
+Welcome to the wxc_security_demo wiki!
+前段时间帮友人解决csrf，后写博客截图需要简单项目截图使用
